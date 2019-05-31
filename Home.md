@@ -6,7 +6,7 @@ Welcome to the greenbook-design wiki!
 # Design System
 
 View it online here:
-https://xd.adobe.com/view/3097f3a1-7d43-4e6d-7560-d38d61e040e1-46a6/
+https://xd.adobe.com/view/3d0140f0-dfd9-4797-58a0-482c5fda4d03-4b30/
 
 A design system is a collection of documentation on principles and best practices, that helps guide a team to build digital products. They are often embodied in UI libraries and pattern libraries, but can extend to include guides on other areas such as 'Voice and Tone'.
 
