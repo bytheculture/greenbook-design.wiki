@@ -14,4 +14,4 @@ A design system is a collection of documentation on principles and best practice
 
 This design system is made in [Adobe XD](https://www.adobe.com/products/xd.html).
 
-Designers: Keyshawn Ramos && Ashton Hatfield 
+Designers: Keyshawn Ramos && Ashton Hatfield && Alyssa Gable
